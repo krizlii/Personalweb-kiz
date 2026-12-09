@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SDIIHS | Santa Domingo Integrated High School</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font-family: Georgia, "Times New Roman", serif; color: #263653; background: linear-gradient(125deg, #e0ffff 0%, #c8f7f7 52%, #e8ffff 100%); }
+header { padding: 21px 12px 19px; text-align: center; color: white; background: linear-gradient(110deg, #087f8c, #20bfc5); }
+header h1 { margin: 0 0 7px; font-size: 23px; letter-spacing: 2px; }
+header p { margin: 3px 0; font-size: 12px; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; align-items: center; min-height: 38px; padding: 0 12px; background: #d7fbfb; box-shadow: 0 2px 8px #24385b12; }
+nav button, nav a, .dropbtn { border: 0; padding: 12px 13px; color: #35445e; background: transparent; font: 13px Georgia, "Times New Roman", serif; cursor: pointer; text-decoration: none; }
+nav button:hover, nav button.active, nav a:hover, .dropdown:hover .dropbtn { background: #b8eeee; }
+.dropdown { position: relative; }
+.dropdown-content { display: none; position: absolute; left: 0; top: 100%; background: white; min-width: 240px; z-index: 10; border: 1px solid #b9e8e8; border-radius: 0 0 8px 8px; box-shadow: 0 8px 16px rgba(0,0,0,0.15); }
+.dropdown-content a { display: block; padding: 11px 14px; color: #263653; text-decoration: none; font-size: 13px; }
+.dropdown-content a:hover { background: #b8eeee; }
+.dropdown:hover .dropdown-content { display: block; }
+.layout { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 18px; max-width: 1100px; margin: 22px auto 20px; padding: 0 18px; }
+aside, main { border: 1px solid #b9e8e8; border-radius: 11px; background: rgba(255,255,255,.82); box-shadow: 0 5px 16px rgba(35,52,91,.08); }
+aside { padding: 18px 16px; align-self: start; }
+aside button { display: block; width: 100%; margin: 0 0 15px; padding: 0; border: 0; color: #263653; background: transparent; text-align: left; font: bold 14px Georgia, "Times New Roman", serif; cursor: pointer; }
+aside button:last-child { margin-bottom: 0; }
+aside button:hover { text-decoration: underline; }
+main { min-height: 195px; padding: 22px 22px 20px; }
+main h2 { margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid #d7ddeb; color: #304767; font-size: 22px; }
+main p { margin: 12px 0; font-size: 15px; line-height: 1.5; }
+main ul { margin: 12px 0; padding-left: 20px; font-size: 15px; line-height: 1.8; }
+footer { max-width: 1064px; margin: 0 auto; padding: 24px 15px; border-radius: 7px 7px 0 0; color: white; text-align: center; font-size: 13px; background: linear-gradient(110deg, #087f8c, #159da5); }
+@media (max-width: 560px) {
+header { padding-top: 20px; }
+header h1 { font-size: 21px; }
+header p { font-size: 11px; }
+nav { padding: 0 5px; }
+nav button, nav a, .dropbtn { padding: 11px 9px; font-size: 12px; }
+.dropdown-content { min-width: 210px; }
+.layout { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; margin: 16px auto 20px; padding: 0 12px; }
+aside { padding: 14px 10px; }
+aside button { font-size: 12px; margin-bottom: 13px; }
+main { min-height: 160px; padding: 17px 14px; }
+main h2 { font-size: 18px; }
+main p { font-size: 12px; }
+main ul { font-size: 12px; }
+footer { margin: 0 8px; padding: 20px 12px; }
+}
+@media (max-width: 360px) {
+.layout { grid-template-columns: 1fr; }
+aside { display: flex; flex-wrap: wrap; gap: 12px; }
+aside button { width: auto; margin: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>SDIIHS</h1>
+<p>Santo Domingo Integrated High School - Catalan</p>
+<p>Brgy. Santa Domingo, Santa Rosa City, Laguna</p>
+</header>
+<nav aria-label="Main navigation">
+<a href="https://depedsantarosa.ph/">Home</a>
+<button data-page="term1">Term 1</button>
+<div class="dropdown">
+<button class="dropbtn">Term 2</button>
+<div class="dropdown-content">
+<a href="ACT1KIZHLE.html">Activity 1</a>
+<a href="ACT2KIZHLE.html">Activity 2</a>
+<a href="ACT3-image.html">Activity 3</a>
+<a href="ACT4KIZHLE - Copy.htmL">Activity 4</a>
+<a href="ACT5-6-link.html">Activity 5</a>
+<a href="ACT5-6-link.html">Activity 6</a>
+<a href="ACT7list.html">Activity 7</a>
+<a href="ACT8table.html">Activity 8</a>
+<a href="ACT9alignment.html">Activity 9</a>
+<a href="basta.html">Activity 10</a>
+<a href="PersonalWeb.html">Activity 11</a>
+<a href="ACT12.html">Activity 12</a>
+</div>
+</div>
+<button data-page="term3">Term 3</button>
+<button data-page="about">About</button>
+</nav>
+<div class="layout">
+<aside aria-label="School information">
+<button data-page="mission">Mission</button>
+<button data-page="vision">Vision</button>
+<button data-page="values">Core Values</button>
+<button data-page="philosophy">Philosophy</button>
+</aside>
+<main id="content" aria-live="polite">
+<h2>Welcome SDIIHS!</h2>
+<p>Santa Rosa is a place to explore, learn and discover!</p>
+<p>Select for related subjects.</p>
+<p>"10 - Pulag"</p>
+</main>
+</div>
+<footer>© Batang Santo likas na mabait, matalino, at aktibo</footer>
+<script>
+const pages = {
+home: { title: "Welcome SDIIHS!", body: '<p>Santa Rosa is a place to explore, learn and discover!</p><p>Select for related subjects.</p><p>"10 - Pulag"</p>' },
+term1: { title: "Welcome SDIHS!", body: "<p>Batang Santo likas na mabait, matalino, at aktibo!</p><p>School for talented students.</p><p>10 - Pulag</p>" },
+term3: { title: "Term 3", body: "<p>Coming soon...</p>" },
+about: { title: "About SDIIHS", body: "<p>Santo Domingo Integrated High School, Brgy. Santo Domingo, Santa Rosa City, Laguna.</p>" },
+mission: { title: "Mission", body: "<p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education.</p>" },
+vision: { title: "Vision", body: "<p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p><p>As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.</p>" },
+values: { title: "Core Values", body: "<ul><li>Maka-Diyos</li><li>Maka-tao</li><li>Makakalikasan</li><li>Makabansa</li></ul>" },
+philosophy: { title: "Philosophy", body: "<p>Philosophy in Educational Management</p><p>Your achievement reflects dedication, perseverance, and an unwavering commitment to educational excellence.</p>" }
+};
+const content = document.getElementById("content");
+const buttons = document.querySelectorAll("nav button, aside button");
+buttons.forEach(button => {
+button.addEventListener("click", () => {
+const page = pages[button.dataset.page];
+if (!page) return;
+content.innerHTML = `<h2>${page.title}</h2>${page.body}`;
+document.querySelectorAll("nav button").forEach(item => item.classList.remove("active"));
+const navButton = document.querySelector(`nav button[data-page="${button.dataset.page}"]`);
+if (navButton) navButton.classList.add("active");
+});
+});
+</script>
+</body>
+</html>
