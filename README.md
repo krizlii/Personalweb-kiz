@@ -1,1 +1,1 @@
-Personalweb-kiz.github.io
+Personalweb-kiz.github.io/settings/pages
